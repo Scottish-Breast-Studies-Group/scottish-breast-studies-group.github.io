@@ -82,16 +82,18 @@ permalink: /studies/
 * ***Why it matters:** Research shows that approximately 50% of newly diagnosed breast cancer patients develop acute insomnia. If untreated, this often becomes a long-term (chronic) problem that is much harder to fix later, which can negatively impact people's physical, cognitive, and psychological wellbeing. This study hopes to "nip it in the bud" during the early treatment phase.*
 
 
-### DECIDE: How healthcare professionals discuss and recruit patients to breast cancer de-escalation trials
-* **Purpose:** This qualitative interview study explores healthcare professionals' experience of discussing and recruiting participants to trials that test reduced treatment intensity (de-escalation) in breast cancer. It aims to understand the behavioural, communication and organisational factors that shape these recruitment conversations.
-* **Population:** UK oncologists, surgeons, breast cancer nurses, oncology nurses and research nurses with experience of recruiting to, or discussing, de-escalation trials. Any level of experience counts.
-* **Method:** One-to-one semi-structured interviews of about 45 minutes, held online on Microsoft Teams at a time that suits the participant. Findings are mapped to the Theoretical Domains Framework, building on a systematic review of existing studies.
-* **Key Outcomes:** Barriers to and enablers of recruitment to de-escalation trials, to inform practical strategies, tools and training for healthcare professionals who introduce these trials to patients.
-* **Locations:** UK-wide; interviews are held online. Run from the University of Aberdeen.
+### DECIDE: DE-escalation Clinical trial recruitment: Interviews exploring behavioural Determinants and Experiences
+* **Purpose:** Breast cancer de-escalation trials test whether some patients can safely have less treatment, but they are often hard to recruit to. Asking patients to consider less treatment is a very different conversation from offering a new therapy. DECIDE aims to understand what influences healthcare professionals when they have these conversations, so that future training and support can be better targeted.
+* **Population:** UK-based healthcare professionals, including oncologists, breast surgeons, breast care nurses, radiologists, research nurses and trial recruiters, who are or have been involved in discussing or recruiting patients to breast cancer de-escalation trials. Experience of one trial is enough.
+* **Method:** A qualitative interview study. Participants complete a short background questionnaire, then take part in a single one-to-one, audio-recorded online interview on Microsoft Teams. Interviews are analysed inductively and with the Theoretical Domains Framework. The study aims to recruit 15 to 25 participants with varying levels of trial recruitment experience.
+* **Key Outcomes:** The primary outcome is the behavioural determinants that influence healthcare professionals' recruitment of eligible patients to de-escalation trials. Secondary outcomes explore social, professional and organisational factors, such as team dynamics, time and resource constraints, and trial infrastructure.
+* **Locations:** UK-wide, with interviews held online. Run from the University of Aberdeen.
 * **Lead Investigator:** Prof. Sara J MacLennan (University of Aberdeen). **Researcher:** Paulina Strach, PhD student (University of Aberdeen).
-* **Recruiting:** Now, with interviews running to the end of February 2027. To take part or ask a question, email Paulina at [p.strach.24@abdn.ac.uk](mailto:p.strach.24@abdn.ac.uk); a full participant information sheet follows first contact.
-* **Webinar:** Paulina presented DECIDE on Friday 11 December 2026. See the [webinars page](/webinars/) for the recording.
-* ***Why it matters:*** *De-escalation trials ask whether some people can safely have less treatment, but they are often hard to recruit to. Most research so far has looked at patients' views; far less is known about what makes these conversations difficult for the professionals who hold them. Understanding this should help future de-escalation trials recruit.*
+* **Ethics:** Approved by the School Ethics Review Board, School of Medicine, Medical Sciences and Nutrition, University of Aberdeen (ref. 14475189).
+* **Take part:** Recruiting now, with interviews running to the end of February 2027. To find out more or register your interest, email Paulina Strach at [p.strach.24@abdn.ac.uk](mailto:p.strach.24@abdn.ac.uk).
+* **[Download the study information (PDF)](/assets/docs/decide-study-information.pdf)**
+* **Webinar:** [Watch Paulina's webinar on DECIDE](https://youtu.be/-Hs79e6RiBo) (11 December 2026), or see all recordings on the [webinars page](/webinars/#archive).
+* ***Why it matters:*** *De-escalation trials struggle to recruit, partly because asking patients to accept less treatment is a very different conversation from offering a new therapy. Understanding what shapes these discussions will provide an evidence base for practical tools and training to support recruiters, helping these trials succeed and ultimately spare patients unnecessary treatment.*
 
 ---
 
