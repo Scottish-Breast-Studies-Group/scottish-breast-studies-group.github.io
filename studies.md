@@ -82,6 +82,17 @@ permalink: /studies/
 * ***Why it matters:** Research shows that approximately 50% of newly diagnosed breast cancer patients develop acute insomnia. If untreated, this often becomes a long-term (chronic) problem that is much harder to fix later, which can negatively impact people's physical, cognitive, and psychological wellbeing. This study hopes to "nip it in the bud" during the early treatment phase.*
 
 
+### DECIDE: How healthcare professionals discuss and recruit patients to breast cancer de-escalation trials
+* **Purpose:** This qualitative interview study explores healthcare professionals' experience of discussing and recruiting participants to trials that test reduced treatment intensity (de-escalation) in breast cancer. It aims to understand the behavioural, communication and organisational factors that shape these recruitment conversations.
+* **Population:** UK oncologists, surgeons, breast cancer nurses, oncology nurses and research nurses with experience of recruiting to, or discussing, de-escalation trials. Any level of experience counts.
+* **Method:** One-to-one semi-structured interviews of about 45 minutes, held online on Microsoft Teams at a time that suits the participant. Findings are mapped to the Theoretical Domains Framework, building on a systematic review of existing studies.
+* **Key Outcomes:** Barriers to and enablers of recruitment to de-escalation trials, to inform practical strategies, tools and training for healthcare professionals who introduce these trials to patients.
+* **Locations:** UK-wide; interviews are held online. Run from the University of Aberdeen.
+* **Lead Investigator:** Prof. Sara J MacLennan (University of Aberdeen). **Researcher:** Paulina Strach, PhD student (University of Aberdeen).
+* **Recruiting:** Now, with interviews running to the end of February 2027. To take part or ask a question, email Paulina at [p.strach.24@abdn.ac.uk](mailto:p.strach.24@abdn.ac.uk); a full participant information sheet follows first contact.
+* **Webinar:** Paulina presented DECIDE on Friday 11 December 2026. See the [webinars page](/webinars/) for the recording.
+* ***Why it matters:*** *De-escalation trials ask whether some people can safely have less treatment, but they are often hard to recruit to. Most research so far has looked at patients' views; far less is known about what makes these conversations difficult for the professionals who hold them. Understanding this should help future de-escalation trials recruit.*
+
 ---
 
 ## Completed Studies
