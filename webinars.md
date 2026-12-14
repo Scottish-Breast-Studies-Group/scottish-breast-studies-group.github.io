@@ -7,22 +7,20 @@ permalink: /webinars/
 We host regular webinars covering topics in breast disease and breast cancer research, diagnosis and management.
 
 ## Next Session  
-**SPRINT study: Sodium-Glucose Transporter 2 Inhibition in Anthracycline-Related Cardiac and Skeletal Muscle Toxicity: A Molecular Approach to Cardioprotection**
+**Indocyanine green as a tracer for sentinel lymph node biopsy**
 
-* **Speakers:** Dr Joel Allotey and Sylvia Kamya, University of Aberdeen
-* **Date:** Monday 7 December 2026
-* **Time:** 13:00 – 13:40
+* **Speakers:** Vassilis Pitsinis and colleagues, Dundee
+* **Date:** Monday 25 January 2027
+* **Time:** 13:10
 * **Platform:** Microsoft Teams
-* **Registration:** [Register on Microsoft Teams](https://events.teams.microsoft.com/event/d26eb9ff-7d99-45d3-9f29-6bcabf933dfd@2e9f06b0-1669-4589-8789-10a06934dc61)
+* **Registration:** link to follow
 
-*SPRINT (Sodium-glucose Transporter Type 2 Inhibition in Anthracycline-related Cardiotoxicity) is a multicentre mechanistic study in people with early breast cancer. Joel and Sylvia will describe how anthracycline chemotherapy affects heart and skeletal-muscle function, and approaches to reducing treatment-related impairment and fatigue.*
+*[ICG tracer research](https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/influence-indocyanine-green-node-fluorescence-study/): using indocyanine green fluorescence as a non-radioactive tracer to identify sentinel lymph nodes during surgery for early breast cancer.*
 
 ## Programme
 
 | Date | Speaker | Topic |
 | --- | --- | --- |
-| 7 December 2026 | Joel Allotey and Sylvia Kamya | **SPRINT study: SGLT2 inhibition in anthracycline-related cardiac and skeletal muscle toxicity.** How anthracycline chemotherapy affects heart and skeletal-muscle function in people with early breast cancer, and approaches to reducing treatment-related impairment and fatigue. 13:00. [Register](https://events.teams.microsoft.com/event/d26eb9ff-7d99-45d3-9f29-6bcabf933dfd@2e9f06b0-1669-4589-8789-10a06934dc61) |
-| 11 December 2026 | Paulina Strach (Aberdeen) | **Why is it hard to recruit to de-escalation trials? Exploring clinicians’ experiences in breast cancer research.** The DECIDE study, which is recruiting UK healthcare professionals involved in de-escalation trials. 13:10. [Register](https://events.teams.microsoft.com/event/8dcf1321-11cc-4894-adca-43472727ad2f@2e9f06b0-1669-4589-8789-10a06934dc61) |
 | 25 January 2027 | Vassilis Pitsinis and colleagues (Dundee) | **[ICG tracer research](https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/influence-indocyanine-green-node-fluorescence-study/):** Using indocyanine green fluorescence as a non-radioactive tracer to identify sentinel lymph nodes during surgery for early breast cancer. |
 
 ## Other events
@@ -36,6 +34,16 @@ We host regular webinars covering topics in breast disease and breast cancer res
 *Click a recording to watch it on our [YouTube channel](https://www.youtube.com/@ScottishBreastStudiesGroup). Recordings have captions and chapters.*
 
 <div class="recording-gallery">
+  <a class="recording-card" href="https://youtu.be/-Hs79e6RiBo">
+    <img src="/assets/images/webinar-2026-12-11-decide.jpg" alt="Why is it hard to recruit to de-escalation trials? Paulina Strach" loading="lazy">
+    <strong>Why is it hard to recruit to de-escalation trials?</strong>
+    <span>Paulina Strach · 11 December 2026</span>
+  </a>
+  <a class="recording-card" href="https://youtu.be/PJ6Y8yRKuWw">
+    <img src="/assets/images/webinar-2026-12-07-sprint.jpg" alt="SPRINT: protecting the heart from anthracyclines, Dr Joel Allotey and Dr Sylvia Kamya" loading="lazy">
+    <strong>SPRINT: protecting the heart from anthracyclines</strong>
+    <span>Dr Joel Allotey and Dr Sylvia Kamya · 7 December 2026</span>
+  </a>
   <a class="recording-card" href="https://youtu.be/iWCIgKY0kRs">
     <img src="/assets/images/webinar-2026-11-06-her2-radical.jpg" alt="HER2-RADiCAL trial update, Professor Iain MacPherson" loading="lazy">
     <strong>HER2-RADiCAL: less treatment after a complete response?</strong>
@@ -64,6 +72,14 @@ We host regular webinars covering topics in breast disease and breast cancer res
 </div>
 
 ### 2026
+* **Why is it hard to recruit to de-escalation trials?** (11 December 2026)  
+  * *(Paulina Strach, University of Aberdeen; chaired by Professor Peter Hall, Edinburgh)*  
+  * Introduces DECIDE, an interview study of UK healthcare professionals' experiences of recruiting patients to breast cancer de-escalation trials, and what the literature already shows about the barriers. DECIDE is recruiting: UK healthcare professionals involved in discussing de-escalation trials can contact Paulina at [p.strach.24@abdn.ac.uk](mailto:p.strach.24@abdn.ac.uk).
+  * [Watch on YouTube](https://youtu.be/-Hs79e6RiBo) (21 minutes, with captions and chapters)
+* **The SPRINT study** (7 December 2026)  
+  * *(Dr Joel Allotey and Dr Sylvia Kamya, Aberdeen; chaired by Beatrix Elsberger, Aberdeen)*  
+  * Whether the SGLT2 inhibitor dapagliflozin can protect the heart and skeletal muscle in people with early breast cancer receiving anthracycline chemotherapy, and how SPRINT measures this with MR spectroscopy and manganese-enhanced MRI.
+  * [Watch on YouTube](https://youtu.be/PJ6Y8yRKuWw) (38 minutes, with captions and chapters)
 * **HER2-RADiCAL trial update** (6 November 2026)  
   * *(Professor Iain MacPherson, Glasgow; chaired by Dr Caroline Michie, Edinburgh)*  
   * Progress of HER2-RADiCAL, a UK trial that uses the response to treatment before surgery to decide how much HER2-targeted treatment people with early HER2-positive breast cancer need afterwards.
