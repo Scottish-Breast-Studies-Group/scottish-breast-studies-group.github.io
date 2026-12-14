@@ -7,13 +7,14 @@ permalink: /webinars/
 We host regular webinars covering topics in breast disease and breast cancer research, diagnosis and management.
 
 ## Next Session  
-**Indocyanine green as a tracer for sentinel lymph node biopsy**
+**ICG for sentinel node biopsy**
 
-* **Speakers:** Vassilis Pitsinis and colleagues, Dundee
+* **Speaker:** Mr Vassilis Pitsinis, Consultant Breast Surgeon, NHS Tayside (Dundee)
+* **Chair:** Prof. Lee Jordan, NHS Tayside and University of Dundee
 * **Date:** Monday 25 January 2027
-* **Time:** 13:10
+* **Time:** 13:10 – 13:50
 * **Platform:** Microsoft Teams
-* **Registration:** link to follow
+* **Registration:** [Register on Microsoft Teams](https://events.teams.microsoft.com/event/6809346a-7933-469b-ac63-7aa68569deff@2e9f06b0-1669-4589-8789-10a06934dc61)
 
 *[ICG tracer research](https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/influence-indocyanine-green-node-fluorescence-study/): using indocyanine green fluorescence as a non-radioactive tracer to identify sentinel lymph nodes during surgery for early breast cancer.*
 
@@ -21,7 +22,7 @@ We host regular webinars covering topics in breast disease and breast cancer res
 
 | Date | Speaker | Topic |
 | --- | --- | --- |
-| 25 January 2027 | Vassilis Pitsinis and colleagues (Dundee) | **[ICG tracer research](https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/influence-indocyanine-green-node-fluorescence-study/):** Using indocyanine green fluorescence as a non-radioactive tracer to identify sentinel lymph nodes during surgery for early breast cancer. |
+| 25 January 2027 | Vassilis Pitsinis (Dundee) | **ICG for sentinel node biopsy.** Using indocyanine green fluorescence as a non-radioactive tracer to identify sentinel lymph nodes during surgery for early breast cancer, including the [INFLUENCE study](https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/influence-indocyanine-green-node-fluorescence-study/). 13:10. [Register](https://events.teams.microsoft.com/event/6809346a-7933-469b-ac63-7aa68569deff@2e9f06b0-1669-4589-8789-10a06934dc61) |
 
 ## Other events
 

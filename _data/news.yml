@@ -15,13 +15,13 @@
   show_until: 2027-03-31
 
 - label: Next webinar
-  title: "Indocyanine green for sentinel node biopsy"
+  title: "ICG for sentinel node biopsy"
   when: "Monday 25 January 2027, 13:10, Microsoft Teams"
   summary: >-
     Vassilis Pitsinis and colleagues (Dundee) on indocyanine green fluorescence as a
     non-radioactive tracer for sentinel lymph nodes in early breast cancer.
-  link_text: Programme
-  link_url: /webinars/
+  link_text: Register on Microsoft Teams
+  link_url: "https://events.teams.microsoft.com/event/6809346a-7933-469b-ac63-7aa68569deff@2e9f06b0-1669-4589-8789-10a06934dc61"
   show_until: 2027-01-25
 
 - label: Conference
