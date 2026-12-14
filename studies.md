@@ -13,6 +13,7 @@ permalink: /studies/
 * **[Website](https://www.dundee.ac.uk/projects/cesar-study)**
 * **Funder:** National Institute for Health and Care Research (NIHR).
 * **Lead Investigator:** Dr. Sarah Savaridas (University of Dundee).
+* **Webinar:** [Watch Dr Sarah Savaridas's update on CESAR](https://youtu.be/NgvrYJFyBss) (5 October 2026).
 * ***Why it matters:*** *MRI is the standard tool for checking how a tumour shrinks during chemotherapy, but the scans are expensive, time-consuming, and difficult for some patients to tolerate. CEM uses a standard mammogram machine with an injected dye, making it quicker, cheaper, and potentially easier on the patient. Proving CEM is as effective as MRI would improve patient comfort and reduce the strain on hospital resources.*
 
 ### EDITH: Early Detection using Information Technology in Health
@@ -24,6 +25,7 @@ permalink: /studies/
 * **Locations:** Approximately 30 breast screening centres across England, Scotland, Wales, and Northern Ireland. The Scottish element is led jointly by the University of Aberdeen, NHS Grampian, and the University of Glasgow.
 * **Funder:** £11 million from the National Institute for Health and Care Research Health Technology Assessment Programme (NIHR HTA).
 * **Lead Investigator:** Prof. Sian Taylor-Phillips (University of Warwick). **Scottish Lead:** Prof. Gerald Lip (University of Aberdeen / NHS Grampian).
+* **Related webinar:** [Breast cancer and AI: from evaluation to implementation in the NHS](https://www.youtube.com/watch?v=7t4ftaEYlOQ), Prof. Gerald Lip (2025).
 * ***Why it matters:*** *The UK faces a significant and growing shortage of radiologists — a 30% shortfall reported in 2023, projected to reach 40% by 2028. Two specialists are currently required to review every mammogram, placing enormous pressure on screening services. If AI can safely take on part of this workload, it could free up over 100,000 clinician hours annually, reduce waiting times, and help catch cancers earlier. The results will directly inform UK government decisions on implementing AI in national screening programmes.*
 
 ### SALTO: Scottish Audit of Lung Toxicity with Novel Oncology Therapies.
@@ -38,9 +40,10 @@ permalink: /studies/
 ### HER2-RADiCAL: Response ADaptive CAre pLan
 * **Purpose:** Focusing on patients with HER2-positive early breast cancer, this study investigates a "de-escalation" approach—reducing the intensity of treatment for patients who respond exceptionally well to initial chemotherapy. It tests whether patients who achieve a pathological complete response after pre-surgery treatment can safely receive a shorter duration of trastuzumab and no further chemotherapy or pertuzumab without increasing the risk of the cancer returning.
 * **[Website](https://www.icr.ac.uk/research-and-discoveries/centres-and-strategic-collaborations/clinical-trials-and-statistics-unit-icr-ctsu/detail/her2-radical)**
-* **Locations:** Recruiting from approximately 40 NHS hospitals across the UK, including sites in Glasgow (Beatson), Edinburgh, Dundee and Aberdeen.
+* **Locations:** Recruiting across the UK, including sites in Glasgow (Beatson), Edinburgh, Dundee and Aberdeen. By 3 November 2026 the trial had recruited 353 of its 720 participants across 67 UK sites.
 * **Funder:** National Institute for Health and Care Research (NIHR) – Health Technology Assessment (HTA) Programme.
 * **Lead Investigator:** Prof. Iain Macpherson (University of Glasgow / Beatson West of Scotland Cancer Centre).
+* **Webinar:** [Watch Professor Iain MacPherson's HER2-RADiCAL update](https://youtu.be/iWCIgKY0kRs) (6 November 2026).
 * ***Why it matters:** Current standard treatment for HER2-positive breast cancer is very intensive and comes with significant side effects, including a risk of heart damage, as well as high costs to the NHS. By identifying patients who have already had an excellent response to early treatment, this study hopes to spare them unnecessary toxicity and long-term side effects while maintaining their high chance of a cure.*
 
 ### SPRINT: Sodium-glucose Transporter Type 2 Inhibition in Anthracycline-related Cardiotoxicity
@@ -52,7 +55,7 @@ permalink: /studies/
 * **[Website](https://clinicaltrials.gov/study/NCT07070765)** (ClinicalTrials.gov NCT07070765)
 * **Funder:** British Heart Foundation (BHF) and Friends of ANCHOR.
 * **Lead Investigator:** Prof. Dana Dawson (University of Aberdeen).
-* **Webinar:** Dr Joel Allotey and Sylvia Kamya present SPRINT on Monday 7 December 2026 at 13:00. [Register](https://events.teams.microsoft.com/event/d26eb9ff-7d99-45d3-9f29-6bcabf933dfd@2e9f06b0-1669-4589-8789-10a06934dc61) or see [details](/webinars/)
+* **Webinar:** [Watch Dr Joel Allotey and Dr Sylvia Kamya's webinar on SPRINT](https://youtu.be/PJ6Y8yRKuWw) (7 December 2026), or see all recordings on the [webinars page](/webinars/#archive).
 * ***Why it matters:*** *Anthracycline-related cardiomyopathy affects up to 10% of patients, and more have subclinical heart impairment. Damage to skeletal muscle has cardiometabolic consequences that can predispose to further cardiovascular disease in later life, after curative treatment for early breast cancer. SPRINT measures how anthracyclines disturb heart and muscle metabolism and whether SGLT2 inhibition can prevent it.*
 
 ### BREAST-AI: Breast cancer clinical Record Evaluation and AI-powered Summary Tool
@@ -98,6 +101,9 @@ permalink: /studies/
 ---
 
 ## Completed Studies
+
+Stein RC, Makris A, Macpherson IR, et al. First results from the OPTIMA phase III randomized non-inferiority trial of test-directed chemotherapy in patients with high clinical risk ER-positive HER2-negative early breast cancer. J Clin Oncol 2026;44(16_suppl):500. [doi:10.1200/JCO.2026.44.16_suppl.500](https://doi.org/10.1200/JCO.2026.44.16_suppl.500). [Watch the results presentation](https://www.youtube.com/watch?v=4AB23KWYF4o)
+***Key Takeaway:*** *In 4,429 people with high clinical risk, ER-positive, HER2-negative early breast cancer, using the Prosigna test to decide who needs chemotherapy (those with a risk-of-recurrence score of 60 or below had endocrine therapy alone) was non-inferior to giving everyone chemotherapy: five-year invasive breast cancer-free survival was 90.4% versus 91.5% (hazard ratio 0.99). The **OPTIMA trial** was led in Scotland by SBSG members Iain MacPherson and Peter Hall.*
 
 de Vries CF, Lip G, Staff RT, Dymiter JA, Tse B, Ng A, Fox G, Oberije C, Anderson LA. Prospective evaluation of artificial intelligence integration into breast cancer screening in multiple workflow settings: **The GEMINI Study**. Nat Cancer. 2026 Mar 10. doi: 10.1038/s43018-026-01126-1. Epub ahead of print. PMID: 41807817.
 ***Key Takeaway*** *The GEMINI study demonstrates that integrating AI into breast cancer screening workflows can maintain or improve cancer detection rates while significantly reducing the workload for human radiologists.*
