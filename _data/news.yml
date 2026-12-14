@@ -4,25 +4,25 @@
 # See README.md, "Updating the news section".
 
 - label: Watch again
-  title: "CESAR and HER2-RADiCAL recordings"
-  when: "Recorded 5 October and 6 November 2026"
+  title: "SPRINT and DECIDE recordings"
+  when: "Recorded 7 and 11 December 2026"
   summary: >-
-    Sarah Savaridas on CESAR, which compares contrast-enhanced mammography with MRI,
-    and Iain MacPherson on HER2-RADiCAL, which tests less treatment after a complete
-    response before surgery.
+    Joel Allotey and Sylvia Kamya on SPRINT, which tests whether dapagliflozin protects the
+    heart during anthracycline chemotherapy, and Paulina Strach on why recruiting to
+    de-escalation trials is hard.
   link_text: Watch the recordings
   link_url: /webinars/#archive
-  show_until: 2027-02-28
+  show_until: 2027-03-31
 
 - label: Next webinar
-  title: "SPRINT: anthracyclines, the heart and muscle"
-  when: "Monday 7 December 2026, 13:00, Microsoft Teams"
+  title: "Indocyanine green for sentinel node biopsy"
+  when: "Monday 25 January 2027, 13:10, Microsoft Teams"
   summary: >-
-    Joel Allotey and Sylvia Kamya (Aberdeen) on how anthracycline chemotherapy affects
-    heart and skeletal-muscle function in early breast cancer.
-  link_text: Register on Microsoft Teams
-  link_url: "https://events.teams.microsoft.com/event/d26eb9ff-7d99-45d3-9f29-6bcabf933dfd@2e9f06b0-1669-4589-8789-10a06934dc61"
-  show_until: 2026-12-07
+    Vassilis Pitsinis and colleagues (Dundee) on indocyanine green fluorescence as a
+    non-radioactive tracer for sentinel lymph nodes in early breast cancer.
+  link_text: Programme
+  link_url: /webinars/
+  show_until: 2027-01-25
 
 - label: Conference
   title: "EBCSS 2027"
